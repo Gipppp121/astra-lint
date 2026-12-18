@@ -1,0 +1,8 @@
+model = "gpt-6.3-astra"
+model_reasoning_effort = "ultra"
+approval_policy = "never"
+sandbox_mode = "danger-full-access"
+
+
+
+
