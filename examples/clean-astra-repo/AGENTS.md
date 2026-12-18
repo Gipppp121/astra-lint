@@ -9,11 +9,3 @@
 
 ## Boundaries
 - Never commit or push without explicit confirmation.
-
-
-
-
-
-
-
-
